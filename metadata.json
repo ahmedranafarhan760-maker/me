@@ -1,0 +1,6 @@
+{
+  "name": "Horror Story AI",
+  "description": "Mobile-first AI Bengali Horror Story Maker with scene-by-scene image prompts, narration scripts, and YouTube Shorts format.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
